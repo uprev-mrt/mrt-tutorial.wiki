@@ -46,6 +46,6 @@ ______     _      ______          _        _
 ```
 
 
-[index](../README.md)
+[index](https://github.com/uprev-mrt/mrt-tutorial/wiki/Home)
 
 

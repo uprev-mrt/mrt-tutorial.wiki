@@ -183,4 +183,4 @@ ______     _      ______          _        _
 
 >tip: inside poly-packet, you can press tab to see available packets to send
 
-[Next Step](custom-proto.md)
+[Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/custom-proto)

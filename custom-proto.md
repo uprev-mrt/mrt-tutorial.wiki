@@ -139,4 +139,4 @@ main.c:129
 
 build!
 
-[Next Step](poly-cli.md)
+[Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/poly-cli)

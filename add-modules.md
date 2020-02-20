@@ -43,4 +43,4 @@ Here are the instructions from STM32/README.md:
 
 Build the project, you will see a warning about 'MRT_SPI_TRANSFER', this is normal because no spi is configured 
 
-[Next Step](toggle-led.md)
+[Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/toggle-led)

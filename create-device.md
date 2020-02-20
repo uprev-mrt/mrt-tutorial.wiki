@@ -250,4 +250,4 @@ main.c:122 *Replace entire while loop*:
 ```
 build the project and run it. The led should turn on to show it passed the device test. If you step through code you will see valid temperature/humidity readings. 
 
-[Next Step](create-proto.md)
+[Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/create-proto)

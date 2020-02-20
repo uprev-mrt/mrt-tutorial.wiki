@@ -24,4 +24,4 @@ MRT_DELAY_MS(1000);                         //wait 1000 ms
 
 Now build and run the project, the green LED on the board should blink!
 
-[Next Step](create-device.md)
+[Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/create-device

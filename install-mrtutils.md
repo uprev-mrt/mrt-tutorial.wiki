@@ -32,4 +32,4 @@ mrt-config -h
 You should see the help output of mrt-config
 
 
-[Next Step](add-modules.md)
+[Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/add-modules)
