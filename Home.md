@@ -3,13 +3,13 @@
 This is a guide for incorporating MrT modules into a project. The guides walks through the full implementation of a project using MrT, a generated device driver, and a custom messaging protocol.  This guide will be broken up into stages. There is a 'reference' branch with Tags showing the end of each stage:
 
 0) [Project start](#start)
-1) [Installing mrtutils ](https://github.com/up-rev/mrt-tutorial/wiki/install-mrtutils.md)
-2) [Add MrT Modules using the mrt-config tool ](https://github.com/up-rev/mrt-tutorial/wiki/add-modules.md)
-3) [Toggle LED using MrT Abstraction Layer ](https://github.com/up-rev/mrt-tutorial/wiki/toggle-led.md)
-4) [Create Device Driver using mrt-device tool](https://github.com/up-rev/mrt-tutorial/wiki/create-device.md)
-5) [Create Poly Packet service](https://github.com/up-rev/mrt-tutorial/wiki/create-proto.md)
-6) [Customize Our Service](https://github.com/up-rev/mrt-tutorial/wiki/custom-proto.md)
-7) [Interact with poly-packet CLI](https://github.com/up-rev/mrt-tutorial/wiki/poly-cli.md)
+1) [Installing mrtutils ](https://github.com/up-rev/mrt-tutorial/wiki/install-mrtutils)
+2) [Add MrT Modules using the mrt-config tool ](https://github.com/up-rev/mrt-tutorial/wiki/add-modules)
+3) [Toggle LED using MrT Abstraction Layer ](https://github.com/up-rev/mrt-tutorial/wiki/toggle-led)
+4) [Create Device Driver using mrt-device tool](https://github.com/up-rev/mrt-tutorial/wiki/create-device)
+5) [Create Poly Packet service](https://github.com/up-rev/mrt-tutorial/wiki/create-proto)
+6) [Customize Our Service](https://github.com/up-rev/mrt-tutorial/wiki/custom-proto)
+7) [Interact with poly-packet CLI](https://github.com/up-rev/mrt-tutorial/wiki/poly-cli)
 
 
 
