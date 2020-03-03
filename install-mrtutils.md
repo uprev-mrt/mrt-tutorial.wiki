@@ -27,7 +27,7 @@ In my experince python setup in windows is very finnicky. If you are developing 
 
 Once you have it installed test with:
 ```bash
-mrt-config -h
+mrt-device -h
 ```
 You should see the help output of mrt-config
 
