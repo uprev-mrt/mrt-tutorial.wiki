@@ -31,5 +31,10 @@ mrt-config -h
 ```
 You should see the help output of mrt-config
 
+**Note:** If you get a 'command not found' error. you made need to add the python path to your path. Add the following line to ~/.bashrc:
+```bash
+export PATH=$HOME/.local/bin:$PATH
+```
+
 
 [Next Step](https://github.com/uprev-mrt/mrt-tutorial/wiki/add-modules)
