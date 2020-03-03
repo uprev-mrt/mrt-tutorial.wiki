@@ -31,9 +31,9 @@ mrt-config -h
 ```
 You should see the help output of mrt-config
 
-**Note:** If you get a 'command not found' error. you made need to add the python path to your path. Add the following line to ~/.bashrc:
+**Note:** If you get a 'command not found' error. you made need to add the local bin path to your path:
 ```bash
-export PATH=$HOME/.local/bin:$PATH
+sudo echo 'export PATH=$HOME/.local/bin:$PATH' >> ~/.bashrc
 ```
 
 
