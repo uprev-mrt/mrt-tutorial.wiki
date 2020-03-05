@@ -47,7 +47,7 @@ void app_my_protocol_init(mrt_uart_handle_t uart_handle)
 
 **Next we can fill out our packet handlers.** 
 
-The only packets we need to handle are: getdata, whoAreYou, and setName. the rest of the handlers can be deleted. (They are define weakly in the service layer)
+The only packets we need to handle are: getdata, whoAreYou, and setName. the rest of the handlers can be deleted. (They are defined weakly in the service layer)
 
 app_my_protocol.c:63
 ```c
