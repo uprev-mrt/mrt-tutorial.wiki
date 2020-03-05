@@ -28,18 +28,16 @@ You should now have a folder called 'MrT' in your projects directory with the su
 Now you need to configure the project to use these submodules. Each platform module should have instructions in its [README](MrT/Platforms/STM32/README.md) document
 
 Here are the instructions from STM32/README.md:
+> note: after importing modules, right click the project and hit refresh so it sees the new directories
 
-> note: right click the project and hit refresh so it sees the new directories
+To use the STM32 platform, cofigure the following settings:
 
->**To use the STM32 platform, cofigure the following settings:**
+**Project->Properties->C/C++ General->Path and Symbols**:
+>* Under the Symbols tab add a symbol named **MRT_PLATFORM** with the value **MRT_STM32_HAL**
 >
->**Project->Properties->C/C++ General->Path and Symbols**:
->>Under the Symbols tab add a symbol named **MRT_PLATFORM** with the value **MRT_STM32_HAL**
+>* Under the Source Location tab click add and select the **Modules** directory under Mr T
 >
->>Under the Source Location tab click add and select the **Modules** directory under Mr T
-> Add The modules directory to the include list for GCC (and G++ if used)
->
->
+>* Under the Includes tab, click add and add the path to the **Modules** directory under Mr T
 
 
 Build the project, you will see a warning about 'MRT_SPI_TRANSFER', this is normal because no spi is configured 
