@@ -35,7 +35,8 @@ Here are the instructions from STM32/README.md:
 >
 >**Project->Properties->C/C++ General->Path and Symbols**:
 >>Under the Symbols tab add a symbol named **MRT_PLATFORM** with the value **MRT_STM32_HAL**
->Under the Source Location tab click add and select the **Modules** directory under Mr T
+>
+>>Under the Source Location tab click add and select the **Modules** directory under Mr T
 > Add The modules directory to the include list for GCC (and G++ if used)
 >
 >
