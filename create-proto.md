@@ -159,7 +159,7 @@ poly-packet -i my_protocol.yml
 **inside of poly-packet** *connect over serial with a baud of 115200*
 ```bash
 connect serial:/dev/ttyS3:115200
-ping
+Ping
 ```
 > note: every protocol is built with a ping and ack packet
 
