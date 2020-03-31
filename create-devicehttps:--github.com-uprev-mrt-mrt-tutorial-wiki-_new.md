@@ -196,7 +196,7 @@ int hts_read_temp(hts221_t* dev)
 
 main.c:27 *USER CODE includes section*
 ```c
-#include "Devices/hts221/hts221.h;
+#include "Devices/hts221/hts221.h"
 ```
 
 <br>
